@@ -1,0 +1,48 @@
+﻿<Window x:Class="StudioRecordBooking.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Studio Record Booking"
+        Height="700"
+        Width="1200">
+
+
+    <DockPanel>
+
+
+        <!-- SIDE MENU -->
+        <StackPanel Width="200"
+                    Background="Gray"
+                    DockPanel.Dock="Left">
+
+
+            <TextBlock Text="Studio Booking"
+                       FontSize="24"
+                       Foreground="White"
+                       Margin="10"/>
+
+
+            <Button Content="Artists"
+                    Margin="10"
+                    Click="Artists_Click"/>
+            
+            <Button Content="Studios"
+                Margin="10"
+                Click="Studios_Click"/>
+
+            <Button Content="Bookings"
+                Margin="10"
+                Click="Bookings_Click"/>
+
+
+        </StackPanel>
+
+
+
+        <!-- PAGE AREA -->
+        <Frame Name="MainFrame"/>
+
+
+    </DockPanel>
+
+
+</Window>
